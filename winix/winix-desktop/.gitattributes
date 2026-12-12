@@ -1,0 +1,18 @@
+* text=auto eol=lf
+*.svg text eol=lf
+*.png binary
+*.jpg binary
+*.docx binary
+*.pptx binary
+*.xlsx binary
+/work export-ignore
+/qa export-ignore
+/dist export-ignore
+/build* export-ignore
+/install* export-ignore
+/docs/evidence export-ignore
+/README.old.md export-ignore
+
+# Local agent instructions stay on the development machine.
+[Aa][Gg][Ee][Nn][Tt][Ss].[Mm][Dd] export-ignore
+[Aa][Gg][Ee][Nn][Tt][Ss].[Oo][Vv][Ee][Rr][Rr][Ii][Dd][Ee].[Mm][Dd] export-ignore

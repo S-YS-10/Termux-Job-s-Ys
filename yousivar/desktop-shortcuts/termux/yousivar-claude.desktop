@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Claude AI
+Comment=YOUSIVAR Application Center
+Exec=termux-open-url https://claude.ai/
+Icon=/data/data/com.termux/files/home/.local/share/icons/yousivar/claude.svg
+Terminal=false
+Categories=Network;Utility;
+StartupNotify=true

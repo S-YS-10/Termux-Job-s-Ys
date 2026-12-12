@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=TikTok
+Comment=YOUSIVAR Application Center
+Exec=termux-open-url https://www.tiktok.com/
+Icon=/data/data/com.termux/files/home/.local/share/icons/yousivar/tiktok.svg
+Terminal=false
+Categories=Network;Utility;
+StartupNotify=true

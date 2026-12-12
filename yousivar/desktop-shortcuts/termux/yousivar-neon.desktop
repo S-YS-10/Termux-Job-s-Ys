@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Neon Database
+Comment=YOUSIVAR Application Center
+Exec=termux-open-url https://console.neon.tech/
+Icon=/data/data/com.termux/files/home/.local/share/icons/yousivar/neon.svg
+Terminal=false
+Categories=Network;Utility;
+StartupNotify=true

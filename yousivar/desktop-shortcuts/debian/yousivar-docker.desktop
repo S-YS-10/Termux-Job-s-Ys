@@ -1,0 +1,9 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Docker Hub
+Comment=YOUSIVAR Web Application
+Exec=xdg-open https://hub.docker.com/
+Icon=web-browser
+Terminal=false
+Categories=Development;

@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Canva
+Comment=YOUSIVAR Application Center
+Exec=termux-open-url https://www.canva.com/
+Icon=/data/data/com.termux/files/home/.local/share/icons/yousivar/canva.svg
+Terminal=false
+Categories=Network;Utility;
+StartupNotify=true

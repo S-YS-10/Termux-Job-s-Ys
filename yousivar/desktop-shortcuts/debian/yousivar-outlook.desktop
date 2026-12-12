@@ -1,0 +1,9 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Microsoft Outlook
+Comment=YOUSIVAR Web Application
+Exec=xdg-open https://outlook.live.com/
+Icon=web-browser
+Terminal=false
+Categories=Email;

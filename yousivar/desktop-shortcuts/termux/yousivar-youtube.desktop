@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=YouTube
+Comment=YOUSIVAR Application Center
+Exec=termux-open-url https://youtube.com/
+Icon=/data/data/com.termux/files/home/.local/share/icons/yousivar/youtube.svg
+Terminal=false
+Categories=Network;Utility;
+StartupNotify=true

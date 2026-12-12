@@ -1,0 +1,9 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Yahoo Mail
+Comment=YOUSIVAR Web Application
+Exec=xdg-open https://mail.yahoo.com/
+Icon=web-browser
+Terminal=false
+Categories=Email;

@@ -1,0 +1,9 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Snapchat
+Comment=YOUSIVAR Web Application
+Exec=xdg-open https://web.snapchat.com/
+Icon=web-browser
+Terminal=false
+Categories=Network;

@@ -1,0 +1,9 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Telegram Web
+Comment=YOUSIVAR Web Application
+Exec=xdg-open https://web.telegram.org/
+Icon=web-browser
+Terminal=false
+Categories=Network;

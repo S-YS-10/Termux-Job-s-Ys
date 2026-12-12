@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Microsoft Copilot
+Comment=YOUSIVAR Application Center
+Exec=termux-open-url https://copilot.microsoft.com/
+Icon=/data/data/com.termux/files/home/.local/share/icons/yousivar/copilot.svg
+Terminal=false
+Categories=Network;Utility;
+StartupNotify=true

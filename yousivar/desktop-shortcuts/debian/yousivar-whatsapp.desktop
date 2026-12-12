@@ -1,0 +1,9 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=WhatsApp
+Comment=YOUSIVAR Web Application
+Exec=xdg-open https://web.whatsapp.com/
+Icon=web-browser
+Terminal=false
+Categories=Network;

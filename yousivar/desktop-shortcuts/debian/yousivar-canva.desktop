@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Canva
+Comment=YOUSIVAR AI Studio
+Exec=xdg-open https://www.canva.com/
+Icon=applications-internet
+Terminal=false
+Categories=Network;Utility;
+StartupNotify=true

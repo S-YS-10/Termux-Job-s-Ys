@@ -1,0 +1,9 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Proton Mail
+Comment=YOUSIVAR Web Application
+Exec=xdg-open https://mail.proton.me/
+Icon=web-browser
+Terminal=false
+Categories=Email;

@@ -1,0 +1,36 @@
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+secrets.json
+token.txt
+
+# Runtime and temporary files
+*.log
+*.tmp
+*.swp
+*.bak
+.cache/
+tmp/
+temp/
+
+# Build artifacts
+build/
+build-*/
+CMakeFiles/
+CMakeCache.txt
+node_modules/
+dist/
+out/
+*.o
+*.a
+*.so
+
+# Local metadata
+.DS_Store
+Thumbs.db

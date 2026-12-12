@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Adobe Express
+Comment=YOUSIVAR Application Center
+Exec=termux-open-url https://express.adobe.com/
+Icon=/data/data/com.termux/files/home/.local/share/icons/yousivar/adobe.svg
+Terminal=false
+Categories=Network;Utility;
+StartupNotify=true

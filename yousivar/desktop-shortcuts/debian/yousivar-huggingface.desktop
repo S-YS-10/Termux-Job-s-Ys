@@ -1,0 +1,9 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Hugging Face
+Comment=YOUSIVAR Web Application
+Exec=xdg-open https://huggingface.co/
+Icon=web-browser
+Terminal=false
+Categories=Development;

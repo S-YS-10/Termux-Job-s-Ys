@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Discord
+Comment=YOUSIVAR Application Center
+Exec=termux-open-url https://discord.com/app
+Icon=/data/data/com.termux/files/home/.local/share/icons/yousivar/discord.svg
+Terminal=false
+Categories=Network;Utility;
+StartupNotify=true
